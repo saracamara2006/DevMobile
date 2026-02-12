@@ -1,0 +1,34 @@
+Campus Life(Sara Camara et Mouhammed Idrissa Ndiaye):
+Petit projet réalisé pour la validation du module Développement Mobile (B2).
+C'est une application sociale qui permet aux étudiants de voir et partager les événements du campus en temps réel.
+
+Ce que l'appli permet de faire 📱
+Connexion / Inscription : Géré via Firebase (Email & Mot de passe).
+
+Fil d'actualité : Affiche la liste des événements postés par les autres étudiants.
+
+Détails : On peut cliquer sur un événement pour voir la date, la description complète et l'image en grand.
+
+Publier un événement : J'ai ajouté la possibilité de mettre un titre, une description et d'uploader une photo depuis la galerie (Bonus activé ✅).
+
+Notifications : Une notification s'affiche sur le téléphone dès qu'un nouvel événement est ajouté par quelqu'un.
+
+Technologies utilisées 🛠️
+Flutter (Dart)
+
+Firebase Firestore (Base de données)
+
+Firebase Storage (Pour stocker les photos des événements)
+
+Firebase Auth (Pour la sécurité des comptes)
+
+Structure du code
+J'ai organisé le projet pour éviter d'avoir un seul gros fichier :
+
+screens/ : Contient toutes les pages (Login, Accueil, Profil...).
+
+services/ : Contient la logique pour les notifications.
+
+main.dart : Juste pour l'initialisation.
+
+Comment lancer le projet ?
